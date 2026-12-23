@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Orchard Kart</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#10251f;font-family:Inter,ui-sans-serif,system-ui,sans-serif}
+  #game{display:block;width:100vw;height:100vh}
+  #hint{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);color:#eafff4;background:rgba(8,32,25,.72);padding:8px 14px;border:1px solid rgba(255,255,255,.25);border-radius:999px;font-size:14px;letter-spacing:.02em;pointer-events:none}
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Aurora Orchard Kart racing game"></canvas>
+<div id="hint">WASD or arrows drive · Shift drift · Space use item · Click start</div>
+<script type="module" src="./src/race.js"></script>
+</body>
+</html>
